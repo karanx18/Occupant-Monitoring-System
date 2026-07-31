@@ -1,0 +1,56 @@
+# ROS 2 build folders
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Calibration and local configuration
+loadcell_calibration.json
+*.local.yaml
+
+# Recorded datasets
+occupant_dataset/
+dataset/
+datasets/
+recordings/
+sessions/
+
+# Generated data files
+*.csv
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+
+# Keep documentation images
+!docs/*.png
+!docs/*.jpg
+!docs/*.jpeg
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# ROS bag files
+*.db3
+*.mcap
+metadata.yaml
