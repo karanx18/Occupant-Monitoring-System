@@ -1,0 +1,13 @@
+sync_node:
+  ros__parameters:
+    queue_size: 20
+    sync_slop: 0.10
+
+live_hx711_loadcell_publisher:
+  ros__parameters:
+    calibration_file: "~/.ros/occupant_sensor_pipeline/loadcell_calibration.json"
+
+data_recorder_node:
+  ros__parameters:
+    output_root: "~/occupant_dataset"
+    max_samples: 100
